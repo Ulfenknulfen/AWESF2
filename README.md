@@ -15,12 +15,13 @@ AWESF2 loads a SoundFont (`.SF2` or `.SBK`) onto an AWE32, SB32 or AWE64. Your G
 - Works with EMM386 or without it
 - Checks every block it writes to the card
 - Has a demo song, an instrument test and a MIDI player, so you can hear a font before you play
+- The player reads MID, KAR, RMI, XMI and Doom's MUS files
 - Sets reverb, chorus and MIDI volume
 - Can load your font at every start of the PC
 
 ## Get it
 
-**[Download AWESF2-2.0.18.zip](AWESF2-2.0.18.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
+**[Download AWESF2-2.0.19.zip](AWESF2-2.0.19.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
 
 The short version, for the impatient:
 
@@ -54,7 +55,7 @@ Something wrong? The **[FAQ](docs/FAQ.md)** has the answers to the usual questio
 | No memory manager, no jumper | no | yes |
 | QEMM, 386MAX, JEMM | no | yes |
 
-The game must be set to **General MIDI**, not to "AWE32". Games that only know AdLib, Sound Blaster or MT-32 cannot use a SoundFont.
+The game must be set to **General MIDI**, not to "AWE32". Games that only know AdLib or Sound Blaster cannot use a SoundFont. For MT-32 games see the [FAQ](docs/FAQ.md#can-i-play-mt-32-games).
 
 ## Tested cards
 

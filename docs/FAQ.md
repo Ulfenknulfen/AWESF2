@@ -29,6 +29,7 @@
 **Fonts**
 [Which font?](#which-soundfont-should-i-take) ·
 [Several fonts](#can-i-load-more-than-one-font) ·
+[MT-32 games](#can-i-play-mt-32-games) ·
 [After a restart](#is-the-font-still-there-after-a-restart)
 
 **About AWESF2**
@@ -174,6 +175,12 @@ A complete **General MIDI** font with all 128 instruments and drums. A single in
 ### Can I load more than one font?
 
 No. A new font always replaces the old one.
+
+### Can I play MT-32 games?
+
+Yes, with `SYNTHMT.SBK` from Creative's drivers (folder `SFBANK`). Load it and set the game to **MT-32** or **Roland**, port 330. It has the instruments in the order of an MT-32. With any other font MT-32 games play the wrong instruments, and General MIDI games sound wrong with `SYNTHMT.SBK`.
+
+Many MT-32 games send sounds of their own to the MT-32. AWESF2 ignores them, so some of these games will not sound right.
 
 ### Is the font still there after a restart?
 

@@ -1,4 +1,4 @@
-AWESF2 v2.0.18 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
+AWESF2 v2.0.19 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
 Copyright 2027 github.com/Ulfenknulfen
 License: CC BY-NC-ND 4.0 - free to use and share, no changes, no commercial use
 Bugs and questions: https://github.com/Ulfenknulfen/AWESF2/issues
@@ -215,6 +215,11 @@ font into registers of the EMU8000. All instruments and drum kits are used, not
 just one. The table lies on the card. AWEGM reads the notes of the game and
 plays them with that table. Your files are never changed.
 
+MT-32 GAMES
+Load SYNTHMT.SBK of Creative and set the game to MT-32 or Roland, port 330. It
+has the instruments in the order of an MT-32, so General MIDI games sound wrong
+with it, and MT-32 games sound wrong with any other font.
+
 INSTRUMENTS MISSING IN THE FONT
 They are taken from the ROM of the card. For that AWESF2 needs SYNTHGM.SBK, the
 list of the ROM sounds. It comes with the drivers of Creative. AWESF2 looks in
@@ -243,9 +248,10 @@ because the instrument data is read from it. The conversion is the same as for
 games, so you hear what a game will sound like. Add /AWE to play through the
 MIDI port and AWEGM, exactly as a game does - a good test if a game stays
 silent. Add /WB for the Wave Blaster or MIDI out.
-Player: Space pauses, Esc
-stops. Test: Left/Right picks an instrument, Up/Down a group of eight, Space
-repeats the current one, Esc ends. MIDI files of format 0 and 1 are supported.
+Player: Space pauses, Esc stops. Test: Left/Right picks an instrument, Up/Down
+a group of eight, Space repeats the current one, Esc ends.
+Formats: standard MIDI files of format 0 and 1 (MID, KAR), RMI, XMI (music of
+the Miles drivers, all songs in the file one after the other) and MUS of Doom.
 
 LIMITS
 - Games with native AWE32 support mostly play the ROM sounds, a few load a bank
@@ -253,7 +259,9 @@ LIMITS
 - At most 4 zones per note, 30 voices (29 in games, with AWEGM).
 - With AWEUTIL /EM:GM velocity layers are ignored, the one for velocity 100 is
   used. AWEGM and the player use them.
-- General MIDI and GS drum kits and variations. No MT-32 emulation.
+- General MIDI and GS drum kits and variations.
+- MT-32 only with SYNTHMT.SBK, see above. Sounds a game sends to the MT-32 are
+  ignored.
 - Key scaling other than 0, 50 or 100 is approximated (sound effects).
 - SF2 modulators and 24-bit data are ignored. SF3 is not supported.
 - Loading a full GM font needs about 450 KB of free conventional memory.
@@ -273,6 +281,10 @@ TESTED ON
 EMM386 and games with DOS/32A have only run on a simulated card so far.
 
 CHANGES
+2.0.19 New: the player reads RMI, XMI, KAR and the MUS files of Doom.
+       Sounds with a soft start (strings, pads, organs) are darker when played
+       softly, as with AWEUTIL. SYNTHMT.SBK: pitch bend of 12 semitones like an
+       MT-32, and a hint which music card to choose.
 2.0.18 Fixed: without %SOUND%\SFBANK\SYNTHGM.SBK all instruments missing in the
        font were played with its first one, mostly a piano, even the drums. The
        file is now found in other places, too. Without it a similar instrument
