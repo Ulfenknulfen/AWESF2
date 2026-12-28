@@ -6,8 +6,37 @@ body:
     id: what
     attributes:
       label: What happened?
-      description: Which command or game, which font, the exact message. A photo of the whole screen is best.
+      description: Which command, what do you see or hear, the exact message. A photo of the whole screen is best.
     validations: {required: true}
+  - type: input
+    id: font
+    attributes:
+      label: Which SoundFont?
+      description: File name and size
+      placeholder: TIMGM6MB.SF2, 6 MB
+    validations: {required: true}
+  - type: input
+    id: game
+    attributes:
+      label: Which game, and which music card is set in its setup?
+      description: Leave it empty if it is not about a game.
+      placeholder: Doom 1.9, General MIDI, port 330
+  - type: dropdown
+    id: when
+    attributes:
+      label: When does it happen?
+      options: ["When loading the font", "When the game starts", "At the first note", "Later in the game", "Something else"]
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options: ["Every time", "Only sometimes", "I tried it only once"]
+  - type: dropdown
+    id: without
+    attributes:
+      label: Does the game run without AWEGM?
+      description: Restart the PC, do not load AWEGM, start the game.
+      options: ["Yes", "No, same problem", "Not tried", "It is not about a game"]
   - type: textarea
     id: report
     attributes:

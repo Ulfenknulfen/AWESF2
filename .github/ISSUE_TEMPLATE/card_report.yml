@@ -15,6 +15,9 @@ body:
     attributes:
       label: Is a memory manager loaded?
       options: ["No, only HIMEM.SYS", "EMM386", "QEMM", "JEMM", "I don't know"]
+  - type: input
+    id: pc
+    attributes: {label: PC and DOS version, placeholder: "Pentium 133, MS-DOS 6.22"}
   - type: textarea
     id: games
     attributes:
@@ -22,3 +25,8 @@ body:
       description: Set the game to General MIDI, port 330. Did you hear your font?
       placeholder: "TIMGM6MB.SF2. The Incredible Machine: works. Doom: works."
     validations: {required: true}
+  - type: textarea
+    id: report
+    attributes:
+      label: The file AWESF2.TXT, if you like
+      description: Type "AWESF2 /REPORT" and drag the file in here. It tells how your card is set up. It contains your CONFIG.SYS and AUTOEXEC.BAT, everybody can read it here.
