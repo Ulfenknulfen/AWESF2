@@ -1,4 +1,4 @@
-AWESF2 v2.0.17 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
+AWESF2 v2.0.18 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
 Copyright 2027 github.com/Ulfenknulfen
 License: CC BY-NC-ND 4.0 - free to use and share, no changes, no commercial use
 Bugs and questions: https://github.com/Ulfenknulfen/AWESF2/issues
@@ -213,9 +213,16 @@ HOW IT WORKS
 AWESF2 uploads and verifies the samples and converts the instruments of the
 font into registers of the EMU8000. All instruments and drum kits are used, not
 just one. The table lies on the card. AWEGM reads the notes of the game and
-plays them with that table. GM programs missing in the font are taken from the
-ROM bank (%SOUND%\SFBANK\SYNTHGM.SBK), if you have that file. Your files are
-never changed.
+plays them with that table. Your files are never changed.
+
+INSTRUMENTS MISSING IN THE FONT
+They are taken from the ROM of the card. For that AWESF2 needs SYNTHGM.SBK, the
+list of the ROM sounds. It comes with the drivers of Creative. AWESF2 looks in
+%SOUND%\SFBANK, in its own folder, next to AWEUTIL and in C:\SB16\SFBANK. If you
+do not have it there, copy it into the folder of AWESF2.
+Without it a similar instrument of the font plays, for example another string
+sound. If the font has no drums, there are none. AWESF2 /LOAD tells you.
+Keys an instrument of the font does not have stay silent.
 
 Loading always replaces the font loaded before. If the new file is damaged or
 too large for the card, the old font stays.
@@ -266,6 +273,10 @@ TESTED ON
 EMM386 and games with DOS/32A have only run on a simulated card so far.
 
 CHANGES
+2.0.18 Fixed: without %SOUND%\SFBANK\SYNTHGM.SBK all instruments missing in the
+       font were played with its first one, mostly a piano, even the drums. The
+       file is now found in other places, too. Without it a similar instrument
+       plays.
 2.0.17 New: games with the DOS extender DOS/32A play music, too. Before, they
        crashed at the start. Without EMM386 only.
        MEM shows the two parts of AWEGM.EXE as AWEDPMI and AWEGM.

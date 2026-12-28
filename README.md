@@ -20,7 +20,7 @@ AWESF2 loads a SoundFont (`.SF2` or `.SBK`) onto an AWE32, SB32 or AWE64. Your G
 
 ## Get it
 
-**[Download AWESF2-2.0.17.zip](AWESF2-2.0.17.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
+**[Download AWESF2-2.0.18.zip](AWESF2-2.0.18.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
 
 The short version, for the impatient:
 
@@ -43,6 +43,7 @@ Something wrong? The **[FAQ](docs/FAQ.md)** has the answers to the usual questio
 | PC | 386 or better, MS-DOS, `HIMEM.SYS` |
 | SoundFont | a complete General MIDI font, for example TimGM6mb (6 MB) |
 | `AWEUTIL.COM` | from Creative's drivers. Recommended, not required |
+| `SYNTHGM.SBK` | from Creative's drivers. Only for fonts that do not have all instruments: the ROM of the card fills the gaps |
 
 ## Which games?
 

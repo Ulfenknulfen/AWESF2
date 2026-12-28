@@ -8,7 +8,7 @@ body:
     validations: {required: true}
   - type: input
     id: versions
-    attributes: {label: AWESF2 version, placeholder: "v2.0.17"}
+    attributes: {label: AWESF2 version, placeholder: "v2.0.18"}
     validations: {required: true}
   - type: dropdown
     id: emm

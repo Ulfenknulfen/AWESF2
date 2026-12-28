@@ -6,6 +6,7 @@
 [The game is silent](#the-game-is-silent) ·
 [Nothing plays at all](#nothing-plays-at-all) ·
 [The old sounds play](#the-game-plays-but-with-the-old-sounds) ·
+[An instrument is missing](#an-instrument-is-missing-or-sounds-wrong) ·
 [Too quiet](#the-music-is-too-quiet)
 
 **Messages**
@@ -59,6 +60,14 @@ Not even `AWESF2 /DEMO`? Then check the volume of the card first: `AWESF2 /VOL:8
 The game is set to "AWE32". It then plays the sounds built into the card. Choose **General MIDI**.
 
 Some games with AWE32 support load a bank of their own and overwrite your font. Then load it again.
+
+### An instrument is missing or sounds wrong
+
+After loading, look at the line `Presets:`.
+
+- **"all 128 GM programs and the drums are in this font":** nothing is missing. Some instruments have no sound for very high or very low keys, those notes stay silent.
+- **"the rest from the ROM":** your font has gaps, the sounds built into the card fill them.
+- **"Similar ones play the rest":** your font has gaps, and AWESF2 did not find `SYNTHGM.SBK`. This file tells where the sounds in the ROM of the card are. It comes with Creative's drivers, in the folder `SFBANK`. Copy it into `C:\AWESF2` and load the font again.
 
 ### The music is too quiet
 
