@@ -1,4 +1,4 @@
-AWESF2 v2.0.19 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
+AWESF2 v2.0.20 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
 Copyright 2027 github.com/Ulfenknulfen
 License: CC BY-NC-ND 4.0 - free to use and share, no changes, no commercial use
 Bugs and questions: https://github.com/Ulfenknulfen/AWESF2/issues
@@ -281,6 +281,8 @@ TESTED ON
 EMM386 and games with DOS/32A have only run on a simulated card so far.
 
 CHANGES
+2.0.20 Fixed: with 2.0.19 Doom and other DOS/4GW games could hang or crash at
+       the first note. Please do not use 2.0.19.
 2.0.19 New: the player reads RMI, XMI, KAR and the MUS files of Doom.
        Sounds with a soft start (strings, pads, organs) are darker when played
        softly, as with AWEUTIL. SYNTHMT.SBK: pitch bend of 12 semitones like an
