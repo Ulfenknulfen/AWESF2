@@ -14,8 +14,8 @@ AWESF2 loads a SoundFont (`.SF2` or `.SBK`) onto an AWE32, SB32 or AWE64. Your G
 - Plays them in General MIDI games: old ones, and DOS/4GW games like Doom
 - Works with EMM386 or without it
 - Checks every block it writes to the card
-- Has a demo song, an instrument test and a MIDI player, so you can hear a font before you play
-- The player reads MID, KAR, RMI, XMI and Doom's MUS files
+- Has a demo song and an instrument test, so you can hear a font before you play
+- Has a [MIDI player](docs/PLAYER.md) for MID, KAR, RMI, XMI and Doom's MUS files
 - Sets reverb, chorus and MIDI volume
 - Can load your font at every start of the PC
 
@@ -80,6 +80,7 @@ It works on your card? [Tell me](https://github.com/Ulfenknulfen/AWESF2/issues/n
 ## More
 
 - [Installation, step by step](docs/INSTALL.md)
+- [The MIDI player](docs/PLAYER.md)
 - [Questions and answers](docs/FAQ.md)
 - [README.TXT](README.TXT): all commands and details, also in the ZIP
 - [Report a problem or a working card](https://github.com/Ulfenknulfen/AWESF2/issues/new/choose), in English or German
