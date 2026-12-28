@@ -156,7 +156,7 @@ AWESF2 /AWE      the AWE with your font
 AWESF2 /WB       the Wave Blaster
 ```
 
-The font stays loaded. Nobody has tried this with a real Wave Blaster yet. If you do, please tell me how it went.
+The font stays loaded. Tested on a CT3900 with a module on the Wave Blaster connector. If yours plays along in AWE mode, please tell me.
 
 ### Does it work in Windows?
 

@@ -62,7 +62,7 @@ The game must be set to **General MIDI**, not to "AWE32". Games that only know A
 | Card | Memory | Version | Result |
 |---|---|---|---|
 | CT4520 (AWE64) | 28 MB | 2.0.20 | works, also with Doom |
-| CT3900 (AWE32) | 8 MB | 2.0.20 | works |
+| CT3900 (AWE32) | 8 MB | 2.0.20 | works, also switching between the AWE and a Wave Blaster module |
 | CT4390 (AWE64 Gold) | 4 MB | before 1.7 | loads and plays fonts |
 
 EMM386 and games with DOS/32A have only run on a simulated card so far.
