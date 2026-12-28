@@ -206,8 +206,8 @@ player always use the AWE. For General MIDI games, select who plays:
   AWESF2 /WB     the Wave Blaster or whatever is connected to MIDI out
 You can switch at any time, the font stays loaded. /LOAD switches to the AWE;
 add /WB to avoid that.
-Not yet tried with a real Wave Blaster: if it plays along in AWE mode, please
-open an issue.
+Tested on a CT3900 with a module on it. If yours plays along in AWE mode,
+load EMM386: then the notes no longer reach it.
 
 HOW IT WORKS
 AWESF2 uploads and verifies the samples and converts the instruments of the
@@ -275,9 +275,9 @@ If there is no card at the AWE port in BLASTER, 620h-680h are searched.
 PnP cards must be configured first (CTCM).
 
 TESTED ON
-  CT4520 (AWE64), 28 MB RAM     AWEGM 2.0.13 to 2.0.16, with Doom
-  CT3900 (AWE32), 8 MB RAM      versions before 1.7, with AWEUTIL 1.20
-  CT4390 (AWE64 Gold), 4 MB RAM versions before 1.7, with AWEUTIL 1.20
+  CT4520 (AWE64), 28 MB RAM     AWEGM 2.0.13 to 2.0.20, with Doom
+  CT3900 (AWE32), 8 MB RAM      AWEGM 2.0.20
+  CT4390 (AWE64 Gold), 4 MB RAM AWEGM 2.0.20
 EMM386 and games with DOS/32A have only run on a simulated card so far.
 
 CHANGES
