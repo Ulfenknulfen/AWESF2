@@ -156,7 +156,7 @@ AWESF2 /AWE      the AWE with your font
 AWESF2 /WB       the Wave Blaster
 ```
 
-The font stays loaded. Tested on a CT3900 with a module on the Wave Blaster connector. If yours plays along in AWE mode, please tell me.
+The font stays loaded. Tested on a CT3900 with a module on the Wave Blaster connector. If yours plays along quietly in AWE mode, load EMM386. Then the notes of the game no longer reach the module. This can only happen with old games and without EMM386, never with DOS/4GW games.
 
 ### Does it work in Windows?
 
