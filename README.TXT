@@ -20,16 +20,15 @@ Updating? Delete the old AWESF2.COM, AWEGM.COM and HDPMI32I.EXE.
 
 EVERY TIME - type these lines, press Enter after each one:
   CD \AWESF2                      go to the folder
-  AWE TIMGM6MB.SF2                wakes the card, loads the font, does it all
+  AWESF2 /WAKE                    wakes the card
+  LH AWEGM                        catches the notes of the games
+  AWESF2 /LOAD TIMGM6MB.SF2       puts your SoundFont on the card
                                   (with /R:30 /C:70 behind it: reverb, chorus)
   AWESF2 /DEMO                    play a song
+Keep this order: AWEGM before the font.
 Do you hear music? Then it works. Esc stops it.
-You don't like typing? After the second line type only AWESF2 for a menu.
-
-What AWE.BAT does, in case you want to do it yourself:
-  AWESF2 /WAKE                    wakes the card (with AWEUTIL if it is there)
-  LH AWEGM.EXE                    catches the notes of the games
-  AWESF2 /LOAD TIMGM6MB.SF2       puts your SoundFont on the card
+You don't like typing? AWESF2 alone shows a menu. And /AUTO, see below, does it
+all at every start of the PC.
 
 IN THE GAME
 Start the setup program of the game. Choose General MIDI, port 330.
@@ -127,8 +126,7 @@ on. Do not confuse it with MPUEN. With EMM386 it does not matter.
 DOS/4GW games, and games with DOS/32A if EMM386 is not loaded, need HDPMI, the
 DPMI host by Japheth. It is built into AWEGM.EXE and starts with it. While such
 a game runs, AWEGM switches the NMI off. If a DOS/4GW game hangs all the same,
-restart the PC and try AWEGM /H (or AWE font.SF2 /H): no NMI at all, old games
-have no music then.
+restart the PC and try AWEGM /H: no NMI at all, old games have no music then.
 HDPMI needs HIMEM.SYS, and with EMM386 also VCPI (do not use the NOVCPI
 option). If it cannot start, AWEGM says so and old games still work.
 A Wave Blaster on the card stays silent as long as AWEGM catches the notes with
@@ -171,10 +169,9 @@ simulated card, explained it with the EMU8000 guide and wrote our own code.
 AWESF2 /WAKE /OWN uses it even if AWEUTIL is there.
 If AdLib stays silent on your card, please tell us.
 UNISOUND starts the card with AdLib music and without AWEUTIL, says its author.
-Not tested by us yet.
 
 AT EVERY START
-First start AWE.BAT and check that a game plays. Then menu item 7 or
+First load the font by hand and check that a game plays. Then menu item 7 or
 AWESF2 /AUTO TIMGM6MB.SF2 adds these lines to AUTOEXEC.BAT:
   C:\AWESF2\AWESF2 /WAKE
   LH C:\AWESF2\AWEGM.EXE
@@ -278,6 +275,7 @@ TESTED ON
   CT4520 (AWE64), 28 MB RAM     AWEGM 2.0.13 to 2.0.20, with Doom
   CT3900 (AWE32), 8 MB RAM      AWEGM 2.0.20
   CT4390 (AWE64 Gold), 4 MB RAM AWEGM 2.0.20
+  AWE64 Legacy                  AWEGM 2.0.20
 EMM386 and games with DOS/32A have only run on a simulated card so far.
 
 CHANGES
@@ -328,7 +326,7 @@ CHANGES
 2.0.6  AWEGM shows the bars only when you change something.
        Fixed: AWESF2 /R: alone also set chorus back to 50.
 2.0.5  AWEGM /R:30 /C:70 sets reverb and chorus, when it starts and later.
-       AWE font.SF2 takes /R: and /C: too. Fewer messages while loading.
+       Fewer messages while loading.
 2.0.4  Order of the bars: sample RAM, chorus, reverb.
 2.0.3  The menu shows reverb and chorus and can change them (F5 to F8, mouse).
        /AUTO keeps the setting.
@@ -343,8 +341,8 @@ CHANGES
        EMM386, without it (MFBEN jumper), and also DOS/4GW games like Doom. It
        takes 12 KB. HDPMI by Japheth is built in, with our corrections.
        Velocity layers: soft and loud notes use the samples meant for them.
-       The card is woken up automatically, also without AWEUTIL. AWE.BAT does
-       it all in one go. Reverb and chorus can be set.
+       The card is woken up automatically, also without AWEUTIL.
+       Reverb and chorus can be set.
        /AUTO writes all the lines a PC needs and finds the right part of
        AUTOEXEC.BAT if there is a start menu.
        /REPORT writes a description of the PC for bug reports.

@@ -48,9 +48,9 @@
 Type `AWESF2 /DEMO /AWE`. It plays the demo the way a game does.
 
 - **You hear it:** the setup of the game is wrong. Choose **General MIDI** and the port behind `P` in your `BLASTER` line, usually 330.
-- **You hear nothing, but `AWESF2 /DEMO` plays:** the notes do not reach `AWEGM`. Start `AWE TIMGM6MB.SF2` again and read what it says about "Old games" and "DOS/4GW games".
+- **You hear nothing, but `AWESF2 /DEMO` plays:** the notes do not reach `AWEGM`. Restart the PC, type the three commands of the [installation, step 4](INSTALL.md#4-start-it) again and read what `AWEGM` says about "Old games" and "DOS/4GW games".
 
-`AWEGM` must be started **before** the font is loaded. `AWE.BAT` does it in the right order.
+`AWEGM` must be started **before** the font is loaded.
 
 ### Nothing plays at all
 
@@ -128,7 +128,7 @@ Loading a complete font needs about 450 KB of free conventional memory. Type `ME
 ### A game hangs or crashes
 
 1. Does it run without AWESF2? Restart the PC and try it.
-2. DOS/4GW game: restart, then type `AWE TIMGM6MB.SF2 /H`. Older games have no music in this mode, but DOS/4GW games do.
+2. DOS/4GW game: restart, then start everything as usual, but with `LH AWEGM /H` instead of `LH AWEGM`. Older games have no music in this mode, but DOS/4GW games do.
 3. Still hangs? Please [report it](#how-do-i-report-a-problem).
 
 Up to version 2.0.12, Doom could hang at `ST_Init: Init status bar`. Take a newer version.

@@ -42,12 +42,20 @@ You need a **complete General MIDI font**, not a single instrument. TimGM6mb is 
 
 ```
 CD \AWESF2
-AWE TIMGM6MB.SF2
+AWESF2 /WAKE
+LH AWEGM
+AWESF2 /LOAD TIMGM6MB.SF2
 ```
 
-`AWE.BAT` does everything a game needs: it wakes up the card, starts `AWEGM` and loads your font.
+| Command | What it does |
+|---|---|
+| `AWESF2 /WAKE` | wakes up the card |
+| `LH AWEGM` | starts the part that catches the notes of the games |
+| `AWESF2 /LOAD` | puts your font on the card |
 
-![AWE.BAT loads a font](../images/start.png)
+Keep this order. In step 7 you let the PC do it for you.
+
+![AWEGM starts, then the font is loaded](../images/start.png)
 
 These two lines tell you what will work:
 

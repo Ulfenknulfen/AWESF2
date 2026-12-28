@@ -27,7 +27,9 @@ The short version, for the impatient:
 
 ```
 CD \AWESF2
-AWE TIMGM6MB.SF2
+AWESF2 /WAKE
+LH AWEGM
+AWESF2 /LOAD TIMGM6MB.SF2
 AWESF2 /DEMO
 ```
 
