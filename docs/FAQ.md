@@ -133,6 +133,8 @@ Loading a complete font needs about 450 KB of free conventional memory. Type `ME
 
 Up to version 2.0.12, Doom could hang at `ST_Init: Init status bar`. Take a newer version.
 
+Blood or another game stops with `DPMI_mapPhysicalToLinear() failed`? Take version 2.0.21 or newer, or choose a resolution without VESA in the setup of the game.
+
 ### Do I need EMM386?
 
 No. With EMM386, `AWEGM` catches the notes of old games through it. Without EMM386, the card itself must report them, see [MFBEN](#what-is-the-mfben-jumper).

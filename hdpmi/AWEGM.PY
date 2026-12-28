@@ -990,3 +990,48 @@ r('''	mov ss:[edx+0],eax
 	mov ss:[edx+4],si
 ''')
 open(d + '/i31swt.asm', 'w', encoding='cp437', newline='').write(s.replace('\n', '\r\n'))
+
+# 7. PAGEMGR.ASM, I31MEM.ASM: a game that takes all the memory (Build engine: Blood) left nothing for
+#    the page tables that int 31h, ax=800h needs to show the video memory of the graphics card:
+#    "DPMI_mapPhysicalToLinear() failed". 32 pages are now kept back: they are not reported as
+#    free, and programs do not get them. 32 tables are enough to map 128 MB.
+s = open(d + '/pagemgr.asm', encoding='cp437', newline='').read().replace('\r\n', '\n')
+r('''	pop ecx
+if 0
+	test [bEnvFlags],ENVF_NOXMS30	;restrict free mem to 63 MB?
+''', '''	pop ecx
+	cmp ecx,32					;AWEGM: for page tables
+	jae @F
+	mov ecx,32
+	cmp ecx,eax
+	jbe @F
+	mov ecx,eax
+@@:
+if 0
+	test [bEnvFlags],ENVF_NOXMS30	;restrict free mem to 63 MB?
+''')
+r('''pm_CommitRegion proc near public
+	mov dl,PTF_PRESENT''', ''';--- AWEGM: the same for memory a program asks for, but leave some for page tables
+
+pm_CommitClient proc near public
+	pushad
+	call pm_GetNumPhysPages
+	sub eax,ecx
+	cmp eax,[esp].PUSHADS.rECX
+	popad
+	jnc pm_CommitRegion
+	ret
+	align 4
+pm_CommitClient endp
+
+pm_CommitRegion proc near public
+	mov dl,PTF_PRESENT''')
+open(d + '/pagemgr.asm', 'w', encoding='cp437', newline='').write(s.replace('\n', '\r\n'))
+s = open(d + '/i31mem.asm', encoding='cp437', newline='').read().replace('\r\n', '\n')
+assert s.count('call pm_CommitRegion') == 3
+s = s.replace('call pm_CommitRegion', 'call pm_CommitClient')
+r('''	include external.inc
+''', '''	include external.inc
+pm_CommitClient proto near		;AWEGM
+''')
+open(d + '/i31mem.asm', 'w', encoding='cp437', newline='').write(s.replace('\n', '\r\n'))

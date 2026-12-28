@@ -48,7 +48,7 @@ body:
     attributes:
       label: AWESF2 version
       description: Shown at the top of "AWESF2 /?"
-      placeholder: v2.0.20
+      placeholder: v2.0.21
     validations: {required: true}
   - type: input
     id: card

@@ -1,4 +1,4 @@
-AWESF2 v2.0.20 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
+AWESF2 v2.0.21 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
 Copyright 2027 github.com/Ulfenknulfen
 License: CC BY-NC-ND 4.0 - free to use and share, no changes, no commercial use
 Bugs and questions: https://github.com/Ulfenknulfen/AWESF2/issues
@@ -279,6 +279,9 @@ TESTED ON
 EMM386 and games with DOS/32A have only run on a simulated card so far.
 
 CHANGES
+2.0.21 Fixed: "DPMI_mapPhysicalToLinear() failed" in Blood and other games with
+       high resolution (VESA). A game could take all the memory, and nothing was
+       left for showing the memory of the graphics card.
 2.0.20 Fixed: with 2.0.19 Doom and other DOS/4GW games could hang or crash at
        the first note. Please do not use 2.0.19.
 2.0.19 New: the player reads RMI, XMI, KAR and the MUS files of Doom.
@@ -378,8 +381,9 @@ BY-NC-ND license does not apply to them either.
 AWEGM.EXE contains a changed HDPMI32I of the HX DOS Extender, Copyright Japheth
 1993-2026, used with his permission. The CC BY-NC-ND license does not apply to
 it. I built it from the source code of HX 2.24 and changed the start, the
-handling of POPF and the return from real mode callbacks. The changed files are
-in the folder hdpmi at https://github.com/Ulfenknulfen/AWESF2
+handling of POPF, the return from real mode callbacks and the memory for page
+tables. The changed files are in the folder hdpmi at
+https://github.com/Ulfenknulfen/AWESF2
 Please report problems to me and not to Japheth.
 His original: https://github.com/Baron-von-Riedesel/HX
 

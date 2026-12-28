@@ -7,6 +7,7 @@
 | `INIT.ASM` | start together with AWEGM |
 | `HDPMI.ASM`, `CLIENTS.ASM` | interrupts are switched on again after `POPF` and `IRET`, although games run with IOPL 0 |
 | `I31SWT.ASM` | DOS/4GW forgets to switch interrupts on again when the sound card interrupts the BIOS. This is corrected here. Doom hung at "ST_Init" without it |
+| `PAGEMGR.ASM`, `I31MEM.ASM` | 32 pages of memory are always kept back for page tables. Otherwise a game that takes all the memory cannot show the memory of the graphics card any more (VESA, function 0800h) |
 
 `AWEGM.PY` makes these changes in the original files of HX 2.24, in the folder `Src/HDPMI` with file names in small letters:
 
