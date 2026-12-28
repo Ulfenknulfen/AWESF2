@@ -61,7 +61,7 @@ The game must be set to **General MIDI**, not to "AWE32". Games that only know A
 
 | Card | Memory | Version | Result |
 |---|---|---|---|
-| CT4520 (AWE64) | 28 MB | 2.0.16 | works, also with Doom |
+| CT4520 (AWE64) | 28 MB | 2.0.20 | works, also with Doom |
 | CT3900 (AWE32) | 8 MB | before 1.7 | loads and plays fonts |
 | CT4390 (AWE64 Gold) | 4 MB | before 1.7 | loads and plays fonts |
 
