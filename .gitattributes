@@ -1,0 +1,8 @@
+*.TXT -text
+*.C -text
+*.H -text
+*.EXE binary
+*.MID binary
+*.zip binary
+*.ASM -text
+LICENSE -text

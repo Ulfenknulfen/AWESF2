@@ -1,0 +1,42 @@
+name: Bug report / Fehler melden
+description: Something does not work. English or German, both are fine.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Which command or game, which font, the exact message. A photo of the whole screen is best.
+    validations: {required: true}
+  - type: textarea
+    id: report
+    attributes:
+      label: The file AWESF2.TXT
+      description: Type "AWESF2 /REPORT" right after the problem, without a restart, and drag the file in here. It contains your CONFIG.SYS and AUTOEXEC.BAT. Look through it first, everybody can read it here.
+      placeholder: If the PC hangs, restart it, type AWESF2 /REPORT then and say so here.
+  - type: input
+    id: version
+    attributes:
+      label: AWESF2 version
+      description: Shown at the top of "AWESF2 /?"
+      placeholder: v2.0.17
+    validations: {required: true}
+  - type: input
+    id: card
+    attributes:
+      label: Sound card and its memory
+      description: CT number printed on the card
+      placeholder: CT4520, 28 MB
+    validations: {required: true}
+  - type: dropdown
+    id: emm
+    attributes:
+      label: Is a memory manager loaded?
+      description: Look into CONFIG.SYS.
+      options: ["No, only HIMEM.SYS", "EMM386", "QEMM", "JEMM", "I don't know"]
+    validations: {required: true}
+  - type: input
+    id: pc
+    attributes:
+      label: PC and DOS version
+      placeholder: Pentium 133, MS-DOS 6.22

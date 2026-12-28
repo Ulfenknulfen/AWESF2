@@ -1,0 +1,24 @@
+name: Card report / Karte getestet
+description: It works on your card? Tell me, it goes on the list.
+labels: [card report]
+body:
+  - type: input
+    id: card
+    attributes: {label: Sound card (CT number) and its memory, placeholder: "CT4520, 28 MB"}
+    validations: {required: true}
+  - type: input
+    id: versions
+    attributes: {label: AWESF2 version, placeholder: "v2.0.17"}
+    validations: {required: true}
+  - type: dropdown
+    id: emm
+    attributes:
+      label: Is a memory manager loaded?
+      options: ["No, only HIMEM.SYS", "EMM386", "QEMM", "JEMM", "I don't know"]
+  - type: textarea
+    id: games
+    attributes:
+      label: Which font and which games did you try?
+      description: Set the game to General MIDI, port 330. Did you hear your font?
+      placeholder: "TIMGM6MB.SF2. The Incredible Machine: works. Doom: works."
+    validations: {required: true}

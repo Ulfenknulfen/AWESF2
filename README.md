@@ -1,0 +1,95 @@
+# AWESF2
+
+[![Visitors](https://hits.sh/github.com/Ulfenknulfen/AWESF2.svg?label=visitors&color=0a7ea4)](https://hits.sh/github.com/Ulfenknulfen/AWESF2/)
+
+**Give your old Sound Blaster AWE a new set of instruments – in plain DOS, without Windows.**
+
+AWESF2 loads a SoundFont (`.SF2` or `.SBK`) onto an AWE32, SB32 or AWE64. Your General MIDI games then play with it.
+
+![Menu](images/menu.png)
+
+## What it does
+
+- Loads complete SF2 and SBK fonts, up to the 28 MB an AWE card can use
+- Plays them in General MIDI games: old ones, and DOS/4GW games like Doom
+- Works with EMM386 or without it
+- Checks every block it writes to the card
+- Has a demo song, an instrument test and a MIDI player, so you can hear a font before you play
+- Sets reverb, chorus and MIDI volume
+- Can load your font at every start of the PC
+
+## Get it
+
+**[Download AWESF2-2.0.17.zip](AWESF2-2.0.17.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
+
+The short version, for the impatient:
+
+```
+CD \AWESF2
+AWE TIMGM6MB.SF2
+AWESF2 /DEMO
+```
+
+Do you hear music? Then set your game to **General MIDI, port 330**.
+
+Something wrong? The **[FAQ](docs/FAQ.md)** has the answers to the usual questions.
+
+## What you need
+
+| | |
+|---|---|
+| Sound card | Sound Blaster AWE32, SB32 or AWE64 |
+| Memory on the card | enough for your font. AWESF2 shows how much there is |
+| PC | 386 or better, MS-DOS, `HIMEM.SYS` |
+| SoundFont | a complete General MIDI font, for example TimGM6mb (6 MB) |
+| `AWEUTIL.COM` | from Creative's drivers. Recommended, not required |
+
+## Which games?
+
+| Your PC | Old games | DOS/4GW games |
+|---|---|---|
+| EMM386 of MS-DOS 6 or later | yes | yes |
+| No memory manager, jumper MFBEN closed | yes | yes |
+| No memory manager, no jumper | no | yes |
+| QEMM, 386MAX, JEMM | no | yes |
+
+The game must be set to **General MIDI**, not to "AWE32". Games that only know AdLib, Sound Blaster or MT-32 cannot use a SoundFont.
+
+## Tested cards
+
+| Card | Memory | Version | Result |
+|---|---|---|---|
+| CT4520 (AWE64) | 28 MB | 2.0.16 | works, also with Doom |
+| CT3900 (AWE32) | 8 MB | before 1.7 | loads and plays fonts |
+| CT4390 (AWE64 Gold) | 4 MB | before 1.7 | loads and plays fonts |
+
+EMM386 and games with DOS/32A have only run on a simulated card so far.
+
+It works on your card? [Tell me](https://github.com/Ulfenknulfen/AWESF2/issues/new/choose) and I add it to the list.
+
+## Pictures
+
+| Pick a font | Demo and MIDI player | Instrument test |
+|---|---|---|
+| ![File list](images/files.png) | ![Player](images/player.png) | ![Instrument test](images/test.png) |
+
+*Taken in DOSBox with a simulated card.*
+
+## More
+
+- [Installation, step by step](docs/INSTALL.md)
+- [Questions and answers](docs/FAQ.md)
+- [README.TXT](README.TXT): all commands and details, also in the ZIP
+- [Report a problem or a working card](https://github.com/Ulfenknulfen/AWESF2/issues/new/choose), in English or German
+
+## Thank you
+
+**Japheth** for [HDPMI and the HX DOS Extender](https://github.com/Baron-von-Riedesel/HX). A changed HDPMI is built into `AWEGM.EXE`, with his permission. Without it, DOS/4GW games would stay silent here. The changed files are in [hdpmi](hdpmi).
+
+**Ernie** for testing on real cards.
+
+## License
+
+AWESF2 is freeware under [CC BY-NC-ND 4.0](LICENSE): use it and pass it on unchanged, for free. Please do not sell it and do not share changed versions. HDPMI, the Open Watcom run-time library and Creative's effect tables have their own terms, see [LICENSE](LICENSE).
+
+Sound Blaster, AWE32, AWE64 and SoundFont are trademarks of Creative Technology Ltd. or E-mu Systems. This is a private project, not a Creative product. Nothing from Creative's drivers is included.
