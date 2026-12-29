@@ -100,4 +100,6 @@ It works on your card? [Tell me](https://github.com/Ulfenknulfen/AWESF2/issues/n
 
 AWESF2 is freeware under [CC BY-NC-ND 4.0](LICENSE): use it and pass it on unchanged, for free. Please do not sell it and do not share changed versions. HDPMI, the Open Watcom run-time library and Creative's effect tables have their own terms, see [LICENSE](LICENSE).
 
+Use AWESF2 **at your own risk**. There is no warranty, and I am not liable for any damage, as far as the law allows. Back up your `AUTOEXEC.BAT` and important files first.
+
 Sound Blaster, AWE32, AWE64 and SoundFont are trademarks of Creative Technology Ltd. or E-mu Systems. This is a private project, not a Creative product. Nothing from Creative's drivers is included.

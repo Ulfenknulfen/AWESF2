@@ -2,6 +2,8 @@
 
 [Back to the start page](../README.md) · [FAQ](FAQ.md)
 
+> Use AWESF2 **at your own risk**. There is no warranty, and I am not liable for any damage, as far as the law allows. Back up your `AUTOEXEC.BAT` and important files first.
+
 You only do steps 1 to 3 once. Commands are typed at the DOS prompt, press Enter after each line.
 
 ## 1. Check the card
