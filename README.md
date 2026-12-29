@@ -33,6 +33,8 @@ AWESF2 /LOAD TIMGM6MB.SF2 /C:40 /R:40
 AWESF2 /DEMO
 ```
 
+`/R` is reverb and `/C` is chorus, from 0 (off) to 100. 50 is what the game asks for. You can leave them out.
+
 Do you hear music? Then set your game to **General MIDI, port 330**.
 
 Something wrong? The **[FAQ](docs/FAQ.md)** has the answers to the usual questions.

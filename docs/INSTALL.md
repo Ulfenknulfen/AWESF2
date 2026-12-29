@@ -44,7 +44,7 @@ You need a **complete General MIDI font**, not a single instrument. TimGM6mb is 
 CD \AWESF2
 AWESF2 /WAKE
 LH AWEGM
-AWESF2 /LOAD TIMGM6MB.SF2
+AWESF2 /LOAD TIMGM6MB.SF2 /C:40 /R:40
 ```
 
 | Command | What it does |
@@ -52,6 +52,8 @@ AWESF2 /LOAD TIMGM6MB.SF2
 | `AWESF2 /WAKE` | wakes up the card |
 | `LH AWEGM` | starts the part that catches the notes of the games |
 | `AWESF2 /LOAD` | puts your font on the card |
+
+`/R` is reverb and `/C` is chorus, from 0 (off) to 100. 50 is what the game asks for. You can leave them out.
 
 Keep this order. In step 7 you let the PC do it for you.
 
