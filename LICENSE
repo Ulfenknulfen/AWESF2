@@ -5,6 +5,10 @@ The program, the documentation and the demo song are licensed under the terms
 below. In short, and without replacing them: use it and pass it on unchanged,
 for free. Do not sell it and do not share changed versions.
 
+Use it at your own risk. There is no warranty, and I am not liable for any
+damage, as far as the law allows. Back up your AUTOEXEC.BAT and important files
+first.
+
 Not covered: the parts of the Open Watcom C run-time library that the compiler
 links into AWESF2.EXE. Their source code is available under the Sybase Open
 Watcom Public License 1.0 from https://github.com/open-watcom/open-watcom-v2

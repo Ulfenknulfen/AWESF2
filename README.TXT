@@ -3,6 +3,10 @@ Copyright 2027 github.com/Ulfenknulfen
 License: CC BY-NC-ND 4.0 - free to use and share, no changes, no commercial use
 Bugs and questions: https://github.com/Ulfenknulfen/AWESF2/issues
 
+Use AWESF2 at your own risk. There is no warranty, and I am not liable for any
+damage, as far as the law allows. Back up your AUTOEXEC.BAT and important files
+first.
+
 
 *** START HERE ***
 
@@ -275,7 +279,7 @@ TESTED ON
   CT4520 (AWE64), 28 MB RAM     AWEGM 2.0.13 to 2.0.20, with Doom
   CT3900 (AWE32), 8 MB RAM      AWEGM 2.0.20
   CT4390 (AWE64 Gold), 4 MB RAM AWEGM 2.0.20
-  AWE64 Legacy                  AWEGM 2.0.20
+  AWE64 Legacy, 28 MB RAM       AWEGM 2.0.20
 EMM386 and games with DOS/32A have only run on a simulated card so far.
 
 CHANGES
