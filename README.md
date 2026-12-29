@@ -29,11 +29,11 @@ The short version, for the impatient:
 CD \AWESF2
 AWESF2 /WAKE
 LH AWEGM
-AWESF2 /LOAD TIMGM6MB.SF2 /C:40 /R:40
+AWESF2 /LOAD TIMGM6MB.SF2
 AWESF2 /DEMO
 ```
 
-`/R` is reverb and `/C` is chorus, from 0 (off) to 100. 50 is what the game asks for. You can leave them out.
+You can change reverb and chorus: add `/R:40 /C:40` behind the font. 0 is off, 50 is what the game asks for, 100 is full.
 
 Do you hear music? Then set your game to **General MIDI, port 330**.
 
