@@ -74,6 +74,7 @@ After loading, look at the line `Presets:`.
 
 - `AWESF2 /VOL` shows the MIDI volume of the card, `AWESF2 /VOL:90` changes it. After power-on it is not at full volume.
 - Look into the sound menu of the game. In Doom the music is only at half volume by default.
+- `/VOL` only changes the MIDI volume. The master volume of the card is set by `MIXERSET` from Creative's drivers or another mixer program. If you load it in `AUTOEXEC.BAT`, put it before AWESF2.
 
 ---
 
