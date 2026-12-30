@@ -280,7 +280,8 @@ TESTED ON
   CT3900 (AWE32), 8 MB RAM      AWEGM 2.0.20
   CT4390 (AWE64 Gold), 4 MB RAM AWEGM 2.0.20
   AWE64 Legacy, 28 MB RAM       AWEGM 2.0.20
-EMM386 and games with DOS/32A have only run on a simulated card so far.
+EMM386 has been tested on real hardware, too. Games with DOS/32A have only
+run on a simulated card so far.
 
 CHANGES
 2.0.21 Fixed: "DPMI_mapPhysicalToLinear() failed" in Blood and other games with

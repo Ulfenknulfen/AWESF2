@@ -70,7 +70,7 @@ The game must be set to **General MIDI**, not to "AWE32". Games that only know A
 | CT4390 (AWE64 Gold) | 4 MB | 2.0.20 | works |
 | AWE64 Legacy | 28 MB | 2.0.20 | works |
 
-EMM386 and games with DOS/32A have only run on a simulated card so far.
+EMM386 has been tested on real hardware, too. Games with DOS/32A have only run on a simulated card so far.
 
 It works on your card? [Tell me](https://github.com/Ulfenknulfen/AWESF2/issues/new/choose) and I add it to the list.
 
