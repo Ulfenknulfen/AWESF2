@@ -8,8 +8,6 @@ AWESF2 loads a SoundFont (`.SF2` or `.SBK`) onto an AWE32, SB32 or AWE64. Your G
 
 ![Menu](images/menu.png)
 
-**See and hear it on a real PC:** [Finally! AWESF2 let you load and use your favourite soundfonts in pure DOS](https://www.youtube.com/watch?v=bOqMwSC2XAU), a video by Ernie (PC-Sound-Legacy)
-
 ## What it does
 
 - Loads complete SF2 and SBK fonts, up to the 28 MB an AWE card can use
@@ -75,6 +73,12 @@ The game must be set to **General MIDI**, not to "AWE32". Games that only know A
 EMM386 and games with DOS/32A have only run on a simulated card so far.
 
 It works on your card? [Tell me](https://github.com/Ulfenknulfen/AWESF2/issues/new/choose) and I add it to the list.
+
+## Video
+
+Ernie (PC-Sound-Legacy) shows AWESF2 on a real PC. Click on the picture to watch it on YouTube:
+
+[![Finally! AWESF2 let you load and use your favourite soundfonts in pure DOS](https://img.youtube.com/vi/bOqMwSC2XAU/hqdefault.jpg)](https://www.youtube.com/watch?v=bOqMwSC2XAU)
 
 ## Pictures
 
