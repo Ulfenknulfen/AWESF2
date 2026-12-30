@@ -78,7 +78,7 @@ It works on your card? [Tell me](https://github.com/Ulfenknulfen/AWESF2/issues/n
 
 Ernie (PC-Sound-Legacy) shows AWESF2 on a real PC. Click on the picture to watch it on YouTube:
 
-[![Finally! AWESF2 let you load and use your favourite soundfonts in pure DOS](https://img.youtube.com/vi/bOqMwSC2XAU/hqdefault.jpg)](https://www.youtube.com/watch?v=bOqMwSC2XAU)
+[![Finally! AWESF2 let you load and use your favourite soundfonts in pure DOS](https://img.youtube.com/vi/bOqMwSC2XAU/maxresdefault.jpg)](https://www.youtube.com/watch?v=bOqMwSC2XAU)
 
 ## Pictures
 
