@@ -104,7 +104,7 @@ Ernie (PC-Sound-Legacy) shows AWESF2 on a real PC. Click on the picture to watch
 
 ## Buy me a coffee
 
-AWESF2 is free and stays free. If you use it and like it, I'd be happy about a coffee or two:
+AWESF2 is free. If you use it and like it, I'd be happy about a coffee or two:
 
 **[☕ ko-fi.com/ulfenknulfen](https://ko-fi.com/ulfenknulfen)**
 
