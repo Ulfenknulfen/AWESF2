@@ -8,6 +8,8 @@ AWESF2 loads a SoundFont (`.SF2` or `.SBK`) onto an AWE32, SB32 or AWE64. Your G
 
 ![Menu](images/menu.png)
 
+**See and hear it on a real PC:** [Finally! AWESF2 let you load and use your favourite soundfonts in pure DOS](https://www.youtube.com/watch?v=bOqMwSC2XAU), a video by Ernie (PC-Sound-Legacy)
+
 ## What it does
 
 - Loads complete SF2 and SBK fonts, up to the 28 MB an AWE card can use
@@ -94,7 +96,7 @@ It works on your card? [Tell me](https://github.com/Ulfenknulfen/AWESF2/issues/n
 
 **Japheth** for [HDPMI and the HX DOS Extender](https://github.com/Baron-von-Riedesel/HX). A changed HDPMI is built into `AWEGM.EXE`, with his permission. Without it, DOS/4GW games would stay silent here. The changed files are in [hdpmi](hdpmi).
 
-**Ernie** for testing on real cards.
+**Ernie** for testing on real cards and for his [video](https://www.youtube.com/watch?v=bOqMwSC2XAU).
 
 ## License
 
