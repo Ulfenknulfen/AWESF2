@@ -102,6 +102,14 @@ Ernie (PC-Sound-Legacy) shows AWESF2 on a real PC. Click on the picture to watch
 
 **Ernie** for testing on real cards and for his [video](https://www.youtube.com/watch?v=bOqMwSC2XAU).
 
+## Buy me a coffee
+
+AWESF2 is free and stays free. If you use it and like it, I'd be happy about a coffee or two:
+
+**[☕ ko-fi.com/ulfenknulfen](https://ko-fi.com/ulfenknulfen)**
+
+It goes into parts, boards and test hardware. It is voluntary and does not buy features or support.
+
 ## License
 
 AWESF2 is freeware under [CC BY-NC-ND 4.0](LICENSE): use it and pass it on unchanged, for free. Please do not sell it and do not share changed versions. HDPMI, the Open Watcom run-time library and Creative's effect tables have their own terms, see [LICENSE](LICENSE).
