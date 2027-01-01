@@ -1650,6 +1650,9 @@ awe_go:
 	mov ax,5800h
 	int 21h
 	mov awe_strat,ax
+	mov ax,5803h			;this copy is needed for a moment only. With LH it must not
+	xor bx,bx				;take the upper memory that AWEGM itself needs right after
+	int 21h
 	mov ax,5801h
 	mov bx,2				;last fit
 	int 21h

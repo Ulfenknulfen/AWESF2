@@ -21,7 +21,7 @@ Your card must already work in DOS: you hear sound effects in a game.
 
 ## 2. Copy the files
 
-1. [Download AWESF2-2.0.21.zip](../AWESF2-2.0.21.zip?raw=true) and unzip it.
+1. [Download AWESF2-2.0.22.zip](../AWESF2-2.0.22.zip?raw=true) and unzip it.
 2. Make the folder `C:\AWESF2` on the DOS PC:
 
    ```

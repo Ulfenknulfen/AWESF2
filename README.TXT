@@ -1,4 +1,4 @@
-AWESF2 v2.0.21 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
+AWESF2 v2.0.22 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
 Copyright 2027 github.com/Ulfenknulfen
 License: CC BY-NC-ND 4.0 - free to use and share, no changes, no commercial use
 Bugs and questions: https://github.com/Ulfenknulfen/AWESF2/issues
@@ -141,11 +141,13 @@ EMM386 or HDPMI. With the jumper it may play along.
   AWEGM /ON     catch it again (same as AWESF2 /AWE)
   AWEGM /H      start it without the NMI of the card, for DOS/4GW games only
   AWEGM /R:30   reverb, /C:70 chorus, 0 to 100, at the start or later
-It takes about 22 KB, HDPMI included, and 240 KB of XMS. The table of the
-instruments lies on the card behind the samples (about 30 to 100 KB), AWEGM
-fetches what a song needs. If the font nearly fills the card, extra drum kits
-and variations are left out. If it fills the card completely, use a smaller
-font or AWEUTIL /EM:GM.
+It takes about 22 KB, HDPMI included, and 240 KB of XMS. For LH there must be
+26 KB of upper memory in one piece while it loads. If MEM /C shows AWEGM below:
+load it before the mouse driver and DOSKEY.
+The table of the instruments lies on the card behind the samples (about 30 to
+100 KB), AWEGM fetches what a song needs. If the font nearly fills the card,
+extra drum kits and variations are left out. If it fills the card completely,
+use a smaller font or AWEUTIL /EM:GM.
 Some fonts have different samples for soft and loud notes (velocity layers).
 AWEGM and the player use them, up to four per instrument; more are reduced to
 four, and to fewer if the card is nearly full.
@@ -284,6 +286,10 @@ EMM386 has been tested on real hardware, too. Games with DOS/32A have only
 run on a simulated card so far.
 
 CHANGES
+2.0.22 Fixed: LH AWEGM often put a part of it into conventional memory, although
+       there was enough upper memory. Now it needs about 26 KB of it in one
+       piece while loading, 22 KB afterwards. That can give you 12 KB more
+       conventional memory.
 2.0.21 Fixed: "DPMI_mapPhysicalToLinear() failed" in Blood and other games with
        high resolution (VESA). A game could take all the memory, and nothing was
        left for showing the memory of the graphics card.

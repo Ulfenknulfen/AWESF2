@@ -201,7 +201,7 @@ Keep `AWEUTIL.COM` on the disk anyway. AWESF2 uses it for a moment to wake up th
 
 ### How much memory does it take?
 
-About 22 KB while you play, in upper memory if there is room. In `MEM` you see two names, `AWEGM` and `AWEDPMI`. Both belong together. The instruments themselves are on the card.
+About 22 KB while you play, in upper memory if there is room. While loading, `LH AWEGM` needs about 26 KB of upper memory in one piece. If `MEM /C` shows `AWEGM` in conventional memory, load it before the mouse driver and DOSKEY. In `MEM` you see two names, `AWEGM` and `AWEDPMI`. Both belong together. The instruments themselves are on the card.
 
 ### What am I allowed to do with it?
 

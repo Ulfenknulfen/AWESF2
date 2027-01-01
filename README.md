@@ -21,7 +21,7 @@ AWESF2 loads a SoundFont (`.SF2` or `.SBK`) onto an AWE32, SB32 or AWE64. Your G
 
 ## Get it
 
-**[Download AWESF2-2.0.21.zip](AWESF2-2.0.21.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
+**[Download AWESF2-2.0.22.zip](AWESF2-2.0.22.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
 
 The short version, for the impatient:
 
