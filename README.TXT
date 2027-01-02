@@ -1,4 +1,4 @@
-AWESF2 v2.0.23 TEST 1 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
+AWESF2 v2.0.23 TEST 2 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
 Copyright 2027 github.com/Ulfenknulfen
 License: CC BY-NC-ND 4.0 - free to use and share, no changes, no commercial use
 Bugs and questions: https://github.com/Ulfenknulfen/AWESF2/issues
@@ -80,7 +80,9 @@ AUTOEXEC.BAT. Look through it first: on GitHub everybody can read it.
   AWESF2 /WAKE           Start the card if it is asleep
   AWESF2 /INFO           Show card and memory
   AWESF2 /LIST           Show the loaded SoundFont
-  AWESF2 /LOAD FILE      Load an SF2 or SBK file, replaces the current one
+  AWESF2 /LOAD FILE      Load an SF2 or SBK file, replaces the current one.
+                         A name without a path is also looked for in
+                         %SOUND%\SFBANK
   AWESF2 /LOAD           Pick the file from a list (also in the menu)
   AWESF2 /CLEAR          Erase the complete sample RAM
   AWESF2 /DEMO           Play the built-in demo song
@@ -286,6 +288,9 @@ EMM386 has been tested on real hardware, too. Games with DOS/32A have only
 run on a simulated card so far.
 
 CHANGES
+2.0.23 TEST 2: Fixed: SBK files made with Awave Studio played nearly all notes
+       at the wrong pitch. Thanks to maxtherabbit on VOGONS for the file.
+       New: AWESF2 /LOAD FILE also looks in %SOUND%\SFBANK.
 2.0.23 TEST 1: Old games without EMM386 on a fast PC: AWEGM waits up to 100
        instead of 32 polls for the byte that raised the NMI.
        Thanks to OttoPS and maxtherabbit on VOGONS for the hint.
