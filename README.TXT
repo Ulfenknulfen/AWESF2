@@ -1,4 +1,4 @@
-AWESF2 v2.0.22 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
+AWESF2 v2.0.23 TEST 1 - puts a SoundFont on your AWE32 / SB32 / AWE64, in plain DOS
 Copyright 2027 github.com/Ulfenknulfen
 License: CC BY-NC-ND 4.0 - free to use and share, no changes, no commercial use
 Bugs and questions: https://github.com/Ulfenknulfen/AWESF2/issues
@@ -286,6 +286,9 @@ EMM386 has been tested on real hardware, too. Games with DOS/32A have only
 run on a simulated card so far.
 
 CHANGES
+2.0.23 TEST 1: Old games without EMM386 on a fast PC: AWEGM waits up to 100
+       instead of 32 polls for the byte that raised the NMI.
+       Thanks to OttoPS and maxtherabbit on VOGONS for the hint.
 2.0.22 Fixed: LH AWEGM often put a part of it into conventional memory, although
        there was enough upper memory. Now it needs about 26 KB of it in one
        piece while loading, 22 KB afterwards. That can give you 12 KB more

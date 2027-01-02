@@ -1,5 +1,12 @@
 # AWESF2
 
+> [!NOTE]
+> **This is a test version, 2.0.23 TEST 1.** For old real mode games without EMM386, AWEGM now waits up to 100 instead of 32 polls for the MIDI byte that raised the NMI. That can help on fast PCs. Everything else is the same as in 2.0.22.
+>
+> **[Download AWESF2-2.0.23-TEST1.zip](https://github.com/Ulfenknulfen/AWESF2/raw/nmi-test/AWESF2-2.0.23-TEST1.zip)** and replace `AWESF2.EXE` and `AWEGM.EXE`. Thanks to OttoPS and maxtherabbit on VOGONS!
+>
+> The normal version is on the [main page](https://github.com/Ulfenknulfen/AWESF2).
+
 [![Visitors](https://hits.sh/github.com/Ulfenknulfen/AWESF2.svg?label=visitors&color=0a7ea4)](https://hits.sh/github.com/Ulfenknulfen/AWESF2/)
 
 **Give your old Sound Blaster AWE a new set of instruments – in plain DOS, without Windows.**
@@ -21,7 +28,7 @@ AWESF2 loads a SoundFont (`.SF2` or `.SBK`) onto an AWE32, SB32 or AWE64. Your G
 
 ## Get it
 
-**[Download AWESF2-2.0.22.zip](AWESF2-2.0.22.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
+**[Download AWESF2-2.0.23-TEST1.zip](AWESF2-2.0.23-TEST1.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
 
 The short version, for the impatient:
 
