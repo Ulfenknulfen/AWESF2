@@ -23,6 +23,8 @@ AWESF2 loads a SoundFont (`.SF2` or `.SBK`) onto an AWE32, SB32 or AWE64. Your G
 
 **[Download AWESF2-2.0.22.zip](AWESF2-2.0.22.zip?raw=true)**, then follow the **[installation guide](docs/INSTALL.md)**. It takes about five minutes.
 
+**Testers wanted:** You play old real mode games without EMM386 on a fast PC, and notes are missing or the music hangs? Then try the **[NMI test version](https://github.com/Ulfenknulfen/AWESF2/tree/nmi-test)** and [tell me](https://github.com/Ulfenknulfen/AWESF2/issues/new/choose) if it helps.
+
 The short version, for the impatient:
 
 ```
